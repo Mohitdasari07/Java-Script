@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(101, 92, 92);
+    color: white;
+    font-size: 35px;
+}
+/* select{
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+} */
+h3{
+    font-size: 100px;
+    font-family: monospace;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

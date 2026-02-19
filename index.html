@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Restaurant Filter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- FILTER BUTTONS -->
+    <div class="filter-bar">
+      <button class="filter-btn" id="filterToggle">Filter</button>
+      <button class="filter-btn" id="rating">Rating 4.5+</button>
+      <button class="filter-btn" id="alcohol">Serves Alcohol</button>
+    </div>
+
+    <!-- CARDS CONTAINER -->
+    <div id="restaurantContainer" class="cards"></div>
+
+    <div class="filter-bar">
+      <div class="filter-wrapper">
+        <button class="filter-btn" id="filterToggle">Filter</button>
+
+        <div class="filter-card" id="filterCard">
+          <h3>Filter Restaurants</h3>
+
+          <form id="filterForm" class="filter-options">
+            <label>
+              <input type="radio" name="filter" value="price" />
+              Price: Low to High
+            </label>
+
+            <label>
+              <input type="radio" name="filter" value="distance" />
+              Distance: Low to High
+            </label>
+
+            <label>
+              <input type="radio" name="filter" value="veg" />
+              Veg Only
+            </label>
+
+            <label>
+              <input type="radio" name="filter" value="nonveg" />
+              Non-Veg Only
+            </label>
+
+            <label>
+              <input type="radio" name="filter" value="both" />
+              Veg & Non-Veg
+            </label>
+
+            <div class="filter-actions">
+              <button type="button" class="clear-btn" id="clearFilter">
+                Clear
+              </button>
+              <button type="submit" class="apply-btn">Apply</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <button class="filter-btn" id="rating">Rating 4.5+</button>
+      <button class="filter-btn" id="alcohol">Serves Alcohol</button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
